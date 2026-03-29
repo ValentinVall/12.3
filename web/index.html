@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="ShopMaster - E-Commerce Flutter App">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="apple-mobile-web-app-title" content="ShopMaster">
+    <link rel="apple-touch-icon" href="icons/Icon-192.png">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link rel="stylesheet" type="text/css" href="splash/style.css">
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+    <script>
+        window.addEventListener('flutter-first-frame', function () {
+            document.querySelector('body').style.background = 'transparent';
+        });
+    </script>
+    <title>ShopMaster</title>
+    <base href="/">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Display&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,700|Roboto+Mono:500" rel="stylesheet">
+</head>
+<body>
+    <picture id="splash">
+        <source srcset="splash/img/light-1x.png 1x" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)">
+        <source srcset="splash/img/dark-1x.png 1x" media="(prefers-color-scheme: dark)">
+        <img alt="" aria-hidden="true" src="splash/img/light-1x.png">
+    </picture>
+    <script src="flutter.js" defer></script>
+    <script>
+        window.addEventListener('load', function (ev) {
+            _flutter.loader.loadApplication({
+                serviceWorkerSettings: {
+                    serviceWorkerVersion: null,
+                },
+            });
+        });
+    </script>
+</body>
+</html>

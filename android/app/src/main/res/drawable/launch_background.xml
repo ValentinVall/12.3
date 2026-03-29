@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launch screen background for pre-Android 5.0 -->
+    <drawable name="launch_background">
+        <shape>
+            <solid android:color="@android:color/white" />
+        </shape>
+    </drawable>
+</resources>
